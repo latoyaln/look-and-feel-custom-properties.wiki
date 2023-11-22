@@ -27,5 +27,11 @@ h3 {
     --accent-color-light:#f6f6f2;
     --labels-color: #c2edce;
    }
-  ```
+```
 
+```
+  .sidebar a {
+    text-decoration: none; 
+    color: var(--background-light); 
+  }
+```
