@@ -16,12 +16,9 @@ h3 {
     }
 ```
 
- Ik heb nu alle kleuren geplaatst in de root. Zo zijn de kleuren makkelijk aanpasbaar.
-
 ![kleuren_code conveties](https://github.com/latoyaln/look-and-feel-custom-properties/assets/76912011/08473ca0-2bf3-44e3-aa7b-45b57b89ee1c)
 
-
-
+ Ik heb nu alle kleuren geplaatst in de root. Zo zijn de kleuren makkelijk aanpasbaar.
 ```
   :root {
     /*kleuren*/
@@ -37,5 +34,17 @@ h3 {
   .sidebar a {
     text-decoration: none; 
     color: var(--background-light); 
+  }
+```
+
+Omdat mijn project eerst was opgebouwd volgens de methode die ik eerst gebruikte ben ik door mijn gehele project gegaan om alles te veranderen. 
+
+Na de kleuren ben ik aan de slag gegaan met de fonts een fallback te geven. Dit omdat niet elke laptop en/ of computer dezelfde fonts heeft. Als je geen fallback geeft wordt er een standaard font geladen waardoor de website er in 1 keer anders uit ziet. Ik heb dit daarom toegevoegd in de root.
+
+```
+ :root {
+    /*fonts*/
+    --font-primary: Helvetica, Arial, sans-serif;
+    --font-secondary:'Space Grotesk', Helvetica, Arial, sans-serif;
   }
 ```
